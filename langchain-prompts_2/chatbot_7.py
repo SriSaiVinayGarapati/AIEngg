@@ -29,3 +29,7 @@ while True:
     print("AI: ",result.content)
 
 print(chat_history)
+
+'''
+limitations: once the program ends history is gone , also this as we are appening chat history it exceeds context limit at some point of time , also there are no user and session id's associated with this flow
+'''
