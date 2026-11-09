@@ -1,0 +1,1 @@
+This Repo can be used for learning Langchain...from prompts , stuructered outputs , output parsers , Basic RAG Pipeline , Different chunking , retrieval strategies of RAG , Mini Projects (Youtube Video Transcript RAG , Multimodal RAG (PDF Processing - involving tables , images along with textual data using unstructed package) and a lot more to learn.
